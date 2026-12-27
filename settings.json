@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DbgamingLive",
+    "username": "WOLTEMADE",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 25565,
+    "ip": "Alettonadipollo.aternos.me",
+    "port": 39265,
     "version": "1.21.1"
   },
   "position": {
